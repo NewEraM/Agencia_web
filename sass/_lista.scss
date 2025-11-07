@@ -1,0 +1,25 @@
+@use 'variaveis';
+.lista{
+    padding: variaveis.$espacamento-padrao;
+    &__item{
+        border: 2px solid #000;
+        padding: variaveis.$espacamento-metade;
+        margin-bottom: variaveis.$espacamento-padrao;
+    
+    }
+    &__link {
+        
+        color: variaveis.$cor-primaria;
+        text-decoration: none;
+        &:hover{
+            text-decoration: underline;
+        }
+    }
+    &__titulo{
+        font-size: 20px;
+        margin-bottom: variaveis.$espacamento-metade;
+    }
+    &__descricao{
+        font-size: 14px;
+    }
+}

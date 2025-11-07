@@ -1,0 +1,12 @@
+@use 'variaveis';
+.rodape{
+    text-align: center;
+    background: variaveis.$cor-primaria;
+    color: white;
+    padding: variaveis.$espacamento-padrao;
+
+    &__texto{
+        font-size: 20px;
+        text-align: center;
+    }
+}

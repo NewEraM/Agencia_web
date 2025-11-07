@@ -1,0 +1,78 @@
+.cabecalho {
+  background: #000055;
+  color: white;
+  padding: 20px;
+}
+.cabecalho__titulo {
+  text-align: center;
+}
+
+.conteudo {
+  padding: 20px;
+}
+.conteudo__paragrafo {
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+.conteudo__titulo {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.conteudo__link {
+  color: #000055;
+  text-decoration: none;
+}
+.conteudo__link:hover {
+  text-decoration: underline;
+}
+
+.rodape {
+  text-align: center;
+  background: #000055;
+  color: white;
+  padding: 20px;
+}
+.rodape__texto {
+  font-size: 20px;
+  text-align: center;
+}
+
+.lista {
+  padding: 20px;
+}
+.lista__item {
+  border: 2px solid #000;
+  padding: 40px;
+  margin-bottom: 20px;
+}
+.lista__link {
+  color: #000055;
+  text-decoration: none;
+}
+.lista__link:hover {
+  text-decoration: underline;
+}
+.lista__titulo {
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+.lista__descricao {
+  font-size: 14px;
+}
+
+.botao {
+  border: 1px solid #000;
+  text-align: center;
+  font-size: 20px;
+  background: #ffffff;
+  color: rgb(124, 110, 110);
+  padding: 40px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.botao:hover {
+  background: #f0f0f0;
+}
+
+/*# sourceMappingURL=estilos.css.map */

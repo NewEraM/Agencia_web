@@ -1,0 +1,16 @@
+@use 'variaveis';
+.botao{
+    border: 1px solid #000;
+    text-align: center;
+    font-size: variaveis.$espacamento-padrao;
+    background: #ffffff;
+    color: rgb(124, 110, 110);
+    padding: variaveis.$espacamento-metade;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    &:hover{
+        background: #f0f0f0;
+    }
+}
